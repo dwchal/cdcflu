@@ -163,3 +163,10 @@ fatal: Authentication failed for 'https://github.com/dwchal/cdcflu.git/'
 /home/dougchallener/cdcflu/plot_olmsted.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   fig.text(0.5, 0.01, f'CDC NWSS | Generated {datetime.utcnow().strftime("%Y-%m-%d")}',
 Plot saved.
+[main 479780f] auto: CDC flu update 2026-10-14T17:00:11Z
+ 3 files changed, 22443 insertions(+), 22651 deletions(-)
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/dwchal/cdcflu.git/'
+/home/dougchallener/cdcflu/plot_olmsted.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  fig.text(0.5, 0.01, f'CDC NWSS | Generated {datetime.utcnow().strftime("%Y-%m-%d")}',
+Plot saved.
