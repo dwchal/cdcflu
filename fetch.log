@@ -1,25 +1,3 @@
 /home/dougchallener/cdcflu/plot_olmsted.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
   fig.text(0.5, 0.01, f'CDC NWSS | Generated {datetime.utcnow().strftime("%Y-%m-%d")}',
 Plot saved.
-[main 4b781b7] auto: CDC flu update 2026-11-04T18:00:21Z
- 4 files changed, 22090 insertions(+), 22172 deletions(-)
- create mode 100644 fetch.log.1.gz
-remote: Invalid username or token. Password authentication is not supported for Git operations.
-fatal: Authentication failed for 'https://github.com/dwchal/cdcflu.git/'
-/home/dougchallener/cdcflu/plot_olmsted.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  fig.text(0.5, 0.01, f'CDC NWSS | Generated {datetime.utcnow().strftime("%Y-%m-%d")}',
-Plot saved.
-[main 9cec669] auto: CDC flu update 2026-11-11T18:00:08Z
- 3 files changed, 22102 insertions(+), 22090 deletions(-)
-remote: Invalid username or token. Password authentication is not supported for Git operations.
-fatal: Authentication failed for 'https://github.com/dwchal/cdcflu.git/'
-/home/dougchallener/cdcflu/plot_olmsted.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  fig.text(0.5, 0.01, f'CDC NWSS | Generated {datetime.utcnow().strftime("%Y-%m-%d")}',
-Plot saved.
-[main 78253a4] auto: CDC flu update 2026-11-18T18:00:34Z
- 3 files changed, 22023 insertions(+), 22094 deletions(-)
-remote: Invalid username or token. Password authentication is not supported for Git operations.
-fatal: Authentication failed for 'https://github.com/dwchal/cdcflu.git/'
-/home/dougchallener/cdcflu/plot_olmsted.py:29: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
-  fig.text(0.5, 0.01, f'CDC NWSS | Generated {datetime.utcnow().strftime("%Y-%m-%d")}',
-Plot saved.
